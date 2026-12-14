@@ -1,0 +1,66 @@
+body{
+    background-color: #A8D5E3;
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+ 
+}
+* {
+  margin: 2;
+  padding:5;
+  box-sizing: border-box;
+}
+h1{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;  
+    font-size: 2.5rem;
+    color: #222;
+}
+h2{
+    font-family: 'Pacifico', cursive;
+    font-size: 30;  
+    color: #333;  
+}
+h2 {
+    margin-top: -25px;  
+}
+table {
+    margin-left: 620; 
+     
+  }
+  td, th {text-align: center;
+    
+  }
+  nav{text-align: center;
+    text-transform: uppercase;
+    background-color:#FF78AC;
+    color: #333;
+  }
+  a{
+    color: #F2F0EA;
+    text-decoration: none;
+  }
+  label{text-align: center;font-family: 'Times New Roman', Times, serif;
+    font-size: 30;  
+    color: #333;
+   text-align: center;
+  }
+  input{
+    text-align: center;
+  }
+  .hobby-form {
+    width: 300px;
+    margin: 0 auto;    
+}
+ul,li,ol{
+   text-align: center;font-family: 'Times New Roman', Times, serif; 
+   text-transform: capitalize;
+   font-size: larger;
+}
+ ul {
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
